@@ -1,0 +1,123 @@
+.hakkimizda-card {
+    background: linear-gradient(135deg, #fff 60%, #f8f9fa 100%);
+    border-radius: 24px;
+    box-shadow: 0 8px 32px rgba(208,0,0,0.10), 0 2px 8px rgba(0,0,0,0.08);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 48px 36px;
+    border: 2px solid #d00000;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.hakkimizda-card::before {
+    content: "";
+    position: absolute;
+    top: -40px;
+    right: -40px;
+    width: 120px;
+    height: 120px;
+    background: rgba(208,0,0,0.08);
+    border-radius: 50%;
+    z-index: 0;
+}
+
+.hakkimizda-card-body {
+    position: relative;
+    z-index: 1;
+}
+
+.hakkimizda-card-title {
+    font-size: 2.3rem;
+    font-weight: 800;
+    margin-bottom: 18px;
+    color: #d00000;
+    letter-spacing: 1px;
+    text-shadow: 0 2px 8px rgba(208,0,0,0.08);
+    text-align: center;
+    width: 100%;
+}
+
+.hakkimizda-card-text {
+    font-size: 1.15rem;
+    color: #222;
+    text-align: center;
+    line-height: 1.8;
+    margin-bottom: 0;
+    width: 100%;
+}
+
+.hakkimizda-card-text strong {
+    font-weight: 700;
+    color: #d00000;
+    font-size: 1.18rem;
+    display: block;
+    margin-top: 22px;
+    margin-bottom: 8px;
+    letter-spacing: 0.5px;
+}
+
+.hakkimizda-card-text br {
+    margin-bottom: 8px;
+}
+
+.hakkimizda-card-text ul,
+.hakkimizda-card-text ol {
+    margin-left: auto;
+    margin-right: auto;
+    text-align: left;
+    display: table;
+}
+
+.hakkimizda-card-text li {
+    margin-bottom: 6px;
+    font-size: 1.08rem;
+}
+
+/* Carousel özel süsleme */
+#upsCarousel {
+    border-radius: 24px;
+    box-shadow: 0 8px 32px rgba(208,0,0,0.12), 0 2px 8px rgba(0,0,0,0.10);
+    overflow: hidden;
+    background: linear-gradient(135deg, #fff 60%, #f8f9fa 100%);
+    margin-bottom: 32px;
+}
+#upsCarousel .carousel-inner {
+    border-radius: 24px;
+    width: 100%;
+    height: 320px;
+}
+#upsCarousel img {
+    border-radius: 18px;
+    box-shadow: 0 4px 16px rgba(208,0,0,0.10);
+    background: #fff;
+    padding: 0;
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    display: block;
+}
+#upsCarousel .carousel-control-prev-icon,
+#upsCarousel .carousel-control-next-icon {
+    background-color: #d00000;
+    border-radius: 50%;
+    padding: 8px;
+    box-shadow: 0 2px 8px rgba(208,0,0,0.12);
+}
+#upsCarousel .carousel-control-prev,
+#upsCarousel .carousel-control-next {
+    width: 48px;
+    height: 48px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+#upsCarousel .carousel-indicators [data-bs-target] {
+    background-color: #d00000;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
